@@ -10,6 +10,8 @@ The repository is public, so **nothing readable is ever stored in it**: no names
 feed/index.json        list of published packs (no readable trip information)
 feed/p/<fileId>.bin    one encrypted pack per trip
 recipients.json        public keys only, and which packs each key receives (no names)
+app/latest.json        the newest app version (see "App updates" below)
+app/*.apk              signed release builds of the app (contain no trips or personal data)
 tools/                 the publisher script and tests
 FEED_FORMAT.md         this file
 ```
@@ -87,3 +89,18 @@ After decrypting, the app imports the inner `.trip` exactly as a manual import w
 ```
 
 No names are stored here. Who each key belongs to is kept privately by David (and in Claude's private memory), never in the repository.
+
+# App updates
+
+`app/latest.json`:
+
+```json
+{"format": "pipilinos-app-release", "version": 1,
+ "versionCode": 21, "versionName": "2.1", "minSdk": 26,
+ "apk": "app/pipilinos-trip-2.1.apk", "size": 23456789, "sha256": "<hex>",
+ "signingCertSha256": "<hex of the release signing certificate>",
+ "publishedAt": "2026-12-10T18:00:00Z",
+ "notes": ["Trip photos tile", "Faster start-up"]}
+```
+
+The app downloads `https://raw.githubusercontent.com/<owner>/<repo>/main/<apk>` only when `versionCode` is higher than its own, checks the size, the SHA-256 and that the APK's signing certificate equals both `signingCertSha256` and the installed app's own certificate, then hands it to Android's package installer. Only the two newest APKs are kept in `app/`.
