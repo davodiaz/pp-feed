@@ -1,0 +1,4 @@
+# Never commit readable trip packs: only encrypted feed/p/*.bin files belong here.
+*.trip
+*.zip
+__pycache__/
