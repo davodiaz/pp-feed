@@ -1,5 +1,14 @@
 {
  "format": "pipilinos-feed-recipients",
  "version": 1,
- "keys": []
+ "keys": [
+  {
+   "kid": "b9aec5178127d29285980d100769853d",
+   "pub": "TSDZ_V2lYs2D2m277F7F_gDYmPbAQOpPiSbi8Xud7gE",
+   "fileIds": [
+    "5a60f44b3f464c0a9701",
+    "858ea920ce455b1243b5"
+   ]
+  }
+ ]
 }
