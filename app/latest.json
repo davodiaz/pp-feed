@@ -1,15 +1,15 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  6,
-    "versionName":  "2.0.2",
+    "versionCode":  7,
+    "versionName":  "2.0.3",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.0.2.apk",
-    "size":  3241612,
-    "sha256":  "aff3d22a3b6065ee053faea57950a22385c0ee23802511bec16454f316af963b",
+    "apk":  "app/pipilinos-trip-2.0.3.apk",
+    "size":  3399868,
+    "sha256":  "6ec0196bf45860a7a57bdd384275a86a910536675060fdeacadd23072dee9d82",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-11-27T16:29:11Z",
+    "publishedAt":  "2026-11-27T17:42:05Z",
     "notes":  [
-                  "Roles and names: your phone knows who you are; new home screen with Upcoming and Past trips"
+                  "New icon: Pippa ready for her trip"
               ]
 }
