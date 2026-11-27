@@ -1,0 +1,15 @@
+{
+    "format":  "pipilinos-app-release",
+    "version":  1,
+    "versionCode":  5,
+    "versionName":  "2.0.1",
+    "minSdk":  26,
+    "apk":  "app/pipilinos-trip-2.0.1.apk",
+    "size":  3225228,
+    "sha256":  "94fed4b2719f2785318ba42e29bf5652c17d1d1dec12f2767251e1d492c6e272",
+    "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
+    "publishedAt":  "2026-11-27T16:04:19Z",
+    "notes":  [
+                  "Test release: same app as 2.0, published to check that updates install and keep everything"
+              ]
+}
