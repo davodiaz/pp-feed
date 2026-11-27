@@ -1,15 +1,15 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  8,
-    "versionName":  "2.0.4",
+    "versionCode":  9,
+    "versionName":  "2.0.5",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.0.4.apk",
-    "size":  3399868,
-    "sha256":  "cb6f46efa3efa83a641885d8c55c1bc7493694dc844291079ea8d15f197d5001",
+    "apk":  "app/pipilinos-trip-2.0.5.apk",
+    "size":  3416252,
+    "sha256":  "a577de52a6ddcf9ab7c7c703b877c665033116d557f2aad8a0879c983198231b",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-11-27T19:35:59Z",
+    "publishedAt":  "2026-11-27T23:24:24Z",
     "notes":  [
-                  "Pippa now greets you by name"
+                  "What\u0027s changed keeps every update: unread changes no longer disappear after opening one"
               ]
 }
