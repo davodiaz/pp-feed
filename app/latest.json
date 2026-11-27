@@ -1,15 +1,15 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  7,
-    "versionName":  "2.0.3",
+    "versionCode":  8,
+    "versionName":  "2.0.4",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.0.3.apk",
+    "apk":  "app/pipilinos-trip-2.0.4.apk",
     "size":  3399868,
-    "sha256":  "6ec0196bf45860a7a57bdd384275a86a910536675060fdeacadd23072dee9d82",
+    "sha256":  "cb6f46efa3efa83a641885d8c55c1bc7493694dc844291079ea8d15f197d5001",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-11-27T17:42:05Z",
+    "publishedAt":  "2026-11-27T19:35:59Z",
     "notes":  [
-                  "New icon: Pippa ready for her trip"
+                  "Pippa now greets you by name"
               ]
 }
