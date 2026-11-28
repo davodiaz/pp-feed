@@ -1,15 +1,17 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  9,
-    "versionName":  "2.0.5",
+    "versionCode":  10,
+    "versionName":  "2.1.0",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.0.5.apk",
-    "size":  3416252,
-    "sha256":  "a577de52a6ddcf9ab7c7c703b877c665033116d557f2aad8a0879c983198231b",
+    "apk":  "app/pipilinos-trip-2.1.0.apk",
+    "size":  3481788,
+    "sha256":  "b10f559da830ca290ccbc13650f3cf30119f4d7e9473063bef5cf0f9c34fb3fb",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-11-27T23:24:24Z",
+    "publishedAt":  "2026-11-28T12:39:16Z",
     "notes":  [
-                  "What\u0027s changed keeps every update: unread changes no longer disappear after opening one"
+                  "Shared expenses: who paid what, balances and who owes whom, synced between everyone on the trip",
+                  "Pippa greets everyone by name, and shows her titles",
+                  "A new guest\u0027s first trip now arrives and asks who you are"
               ]
 }
