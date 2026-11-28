@@ -1,17 +1,17 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  11,
-    "versionName":  "2.2.0",
+    "versionCode":  12,
+    "versionName":  "2.2.1",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.2.0.apk",
-    "size":  3514580,
-    "sha256":  "3962050a339d8b9955bda86b7494c5a3a58e37ff0942dce91d053d05ec7f1788",
+    "apk":  "app/pipilinos-trip-2.2.1.apk",
+    "size":  3552056,
+    "sha256":  "ba7bceb267b6858fd7496b613440900978f334c37aaa4346aae64e5b460c7d1e",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-11-28T14:34:55Z",
+    "publishedAt":  "2026-11-28T15:34:10Z",
     "notes":  [
-                  "Travel day: next stop with Navigate, today\u0027s tickets, sunset, spent today and If plans change",
-                  "On mobile data, asks before big trip or app updates (or waits for Wi-Fi)",
-                  "Clearer Trip updates wording"
+                  "Weather at today\u0027s base, with a warning when snow or ice is possible tomorrow",
+                  "Travel-day reminders: morning plan, before fixed bookings, and tomorrow\u0027s plan in the evening",
+                  "Pippa fills the app icon"
               ]
 }
