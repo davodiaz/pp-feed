@@ -1,20 +1,8 @@
 {
  "format": "pipilinos-feed-index",
  "version": 1,
- "updatedAt": "2026-11-28T12:50:44Z",
+ "updatedAt": "2026-11-28T14:09:54Z",
  "packs": [
-  {
-   "fileId": "5a60f44b3f464c0a9701",
-   "file": "p/5a60f44b3f464c0a9701.bin",
-   "rev": 19,
-   "size": 6096570,
-   "sha256": "15716e611c049893240e678f9eaebcd70d9e871a4eb116aa268027f15c1e4517",
-   "kids": [
-    "b9aec5178127d29285980d100769853d",
-    "0115a8da0dbce9931085a822ee320d4d",
-    "a86b25826e033ca779ceeeeff74d1f08"
-   ]
-  },
   {
    "fileId": "858ea920ce455b1243b5",
    "file": "p/858ea920ce455b1243b5.bin",
@@ -35,6 +23,18 @@
    "kids": [
     "b9aec5178127d29285980d100769853d",
     "0115a8da0dbce9931085a822ee320d4d"
+   ]
+  },
+  {
+   "fileId": "5a60f44b3f464c0a9701",
+   "file": "p/5a60f44b3f464c0a9701.bin",
+   "rev": 20,
+   "size": 6098955,
+   "sha256": "d868c76cd9f18d597e7d4feb8615f7fa0a023c585bb6eef6b647dd25a192df4e",
+   "kids": [
+    "b9aec5178127d29285980d100769853d",
+    "0115a8da0dbce9931085a822ee320d4d",
+    "a86b25826e033ca779ceeeeff74d1f08"
    ]
   }
  ]
