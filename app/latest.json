@@ -1,17 +1,17 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  10,
-    "versionName":  "2.1.0",
+    "versionCode":  11,
+    "versionName":  "2.2.0",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.1.0.apk",
-    "size":  3481788,
-    "sha256":  "b10f559da830ca290ccbc13650f3cf30119f4d7e9473063bef5cf0f9c34fb3fb",
+    "apk":  "app/pipilinos-trip-2.2.0.apk",
+    "size":  3514580,
+    "sha256":  "3962050a339d8b9955bda86b7494c5a3a58e37ff0942dce91d053d05ec7f1788",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-11-28T12:39:16Z",
+    "publishedAt":  "2026-11-28T14:34:55Z",
     "notes":  [
-                  "Shared expenses: who paid what, balances and who owes whom, synced between everyone on the trip",
-                  "Pippa greets everyone by name, and shows her titles",
-                  "A new guest\u0027s first trip now arrives and asks who you are"
+                  "Travel day: next stop with Navigate, today\u0027s tickets, sunset, spent today and If plans change",
+                  "On mobile data, asks before big trip or app updates (or waits for Wi-Fi)",
+                  "Clearer Trip updates wording"
               ]
 }
