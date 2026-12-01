@@ -1,17 +1,15 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  12,
-    "versionName":  "2.2.1",
+    "versionCode":  13,
+    "versionName":  "2.2.2",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.2.1.apk",
-    "size":  3552056,
-    "sha256":  "ba7bceb267b6858fd7496b613440900978f334c37aaa4346aae64e5b460c7d1e",
+    "apk":  "app/pipilinos-trip-2.2.2.apk",
+    "size":  3552052,
+    "sha256":  "2d9e78f3fff76b776b3fc683e43b74b615fe7a322586ca63b3e91093ca7ab596",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-11-28T15:34:10Z",
+    "publishedAt":  "2026-12-01T09:28:19Z",
     "notes":  [
-                  "Weather at today\u0027s base, with a warning when snow or ice is possible tomorrow",
-                  "Travel-day reminders: morning plan, before fixed bookings, and tomorrow\u0027s plan in the evening",
-                  "Pippa fills the app icon"
+                  "Tick packing and to-do boxes right in the guide: the same ticks as the Checklist"
               ]
 }
