@@ -1,15 +1,15 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  13,
-    "versionName":  "2.2.2",
+    "versionCode":  14,
+    "versionName":  "2.2.3",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.2.2.apk",
-    "size":  3552052,
-    "sha256":  "2d9e78f3fff76b776b3fc683e43b74b615fe7a322586ca63b3e91093ca7ab596",
+    "apk":  "app/pipilinos-trip-2.2.3.apk",
+    "size":  3568440,
+    "sha256":  "b0a1dd04fad9a3448a84bc657d6bbe1d914f5c7ec7f6340fb9a7043afd1ce9e3",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-12-01T09:28:19Z",
+    "publishedAt":  "2026-12-01T10:04:04Z",
     "notes":  [
-                  "Tick packing and to-do boxes right in the guide: the same ticks as the Checklist"
+                  "Travel documents: add passport and licence photos or a PDF right on the form; tap a document to see the original"
               ]
 }
