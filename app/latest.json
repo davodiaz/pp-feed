@@ -1,15 +1,15 @@
 {
     "format":  "pipilinos-app-release",
     "version":  1,
-    "versionCode":  14,
-    "versionName":  "2.2.3",
+    "versionCode":  15,
+    "versionName":  "2.3.0",
     "minSdk":  26,
-    "apk":  "app/pipilinos-trip-2.2.3.apk",
-    "size":  3568440,
-    "sha256":  "b0a1dd04fad9a3448a84bc657d6bbe1d914f5c7ec7f6340fb9a7043afd1ce9e3",
+    "apk":  "app/pipilinos-trip-2.3.0.apk",
+    "size":  3617592,
+    "sha256":  "9a94e6cc95297e6d0f5bd4d97c73f1d62f399f2d226033586bbc82195ec6345b",
     "signingCertSha256":  "726fb33ece93f0c5b471e2e5332ffbe8a84708a7782c93db27cfe0aeba9bad0c",
-    "publishedAt":  "2026-12-01T10:04:04Z",
+    "publishedAt":  "2026-12-07T11:36:13Z",
     "notes":  [
-                  "Travel documents: add passport and licence photos or a PDF right on the form; tap a document to see the original"
+                  "Shared diary: everyone on the trip now sees each other\u0027s diary entries and photos"
               ]
 }
