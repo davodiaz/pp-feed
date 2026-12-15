@@ -1,7 +1,7 @@
 {
  "format": "pipilinos-feed-index",
  "version": 1,
- "updatedAt": "2026-12-11T13:44:33Z",
+ "updatedAt": "2026-12-15T16:05:45Z",
  "packs": [
   {
    "fileId": "5a2276967ad95bcb9b11",
@@ -29,9 +29,9 @@
   {
    "fileId": "858ea920ce455b1243b5",
    "file": "p/858ea920ce455b1243b5.bin",
-   "rev": 38,
-   "size": 11389544,
-   "sha256": "3ecff3a8510c327a2691ce207ee5c2811904fe88cdfc6cc96b3509fde1b9e8e4",
+   "rev": 39,
+   "size": 11389591,
+   "sha256": "b8f95e21d4761aba7daf93817dd1f7d0e3b1f19dff37ffe6f470094cd4cd2ad3",
    "kids": [
     "b9aec5178127d29285980d100769853d",
     "0115a8da0dbce9931085a822ee320d4d"
